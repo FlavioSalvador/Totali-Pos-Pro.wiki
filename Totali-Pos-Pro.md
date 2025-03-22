@@ -17,6 +17,7 @@ Para lojas de pequeno, médio e grande porte tais como: Móveis e Eletrodomésti
 
 # Diferenciais
 
+![Diferenciais](https://github.com/FlavioSalvador/Totali-Pos-Pro/blob/main/Diferenciais.png)
 
 # Tour Virtual
 
