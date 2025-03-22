@@ -1,3 +1,8 @@
+# Table of Contents
+1. [Apresentação](#Apresentação)
+2. [Diferenciais](#Diferenciais)
+
+
 # Apresentação
 
 O Totali PoS é um sistema de Frente de Caixa que vai além de atender as necessidades específicas do seu negócio. Pensamos na sua Loja como você pensa no seu cliente, de forma única e particular. Por isso, temos soluções que atendem o seu negócio para um eficiente gerenciamento, enquadrado na legislação vigente e que forneça de forma clara e fidedigna as informações necessárias para controlar o desempenho da sua Loja. 
@@ -15,8 +20,7 @@ Para lojas de pequeno, médio e grande porte tais como: Móveis e Eletrodomésti
 | Coluna texto | Coluna texto | Coluna texto |
 
 
-
-## Título 2
+# Diferenciais
 
 ### Título 3
 
