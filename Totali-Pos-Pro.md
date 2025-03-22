@@ -4,6 +4,10 @@ O Totali PoS é um sistema de Frente de Caixa que vai além de atender as necess
 
 Para lojas de pequeno, médio e grande porte tais como: Móveis e Eletrodomésticos, Calçados e Confecções/Têxtil, Auto Peças, Materiais de Construção, Papelarias e Informática.
 
+
+![Pos Pro Login](https://github.com/FlavioSalvador/Totali-Pos-Pro/blob/main/Pos_Pro_Login.png)
+
+
 | Coluna 01 | Coluna 02| Coluna 03 |
 --- | --- | ---
 | Coluna texto | Coluna texto | Coluna texto |
