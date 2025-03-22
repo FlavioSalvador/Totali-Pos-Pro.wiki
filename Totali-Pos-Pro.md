@@ -1,6 +1,8 @@
 # Apresentação
 
-O Totali PoS é um sistema de Frente de Caixa que vai além de atender as necessidades específicas do seu negócio. Pensamos na sua Loja como você pensa no seu cliente, de forma única e particular. Por isso, temos soluções que atendem o seu negócio para um eficiente gerenciamento, enquadrado na legislação vigente e que forneça de forma clara e fidedigna as informações necessárias para controlar o desempenho da sua Loja. O Totali PoS é uma de nossas soluções que está devidamente homologado e certificado para emitir cupom fiscal, cupom fiscal eletrônico e nota fiscal eletrônica, os quais foram implantados e são atualizados de acordo com as exigências legais previstas para o seu Estado e Município. Nossas soluções atendem a legislação do PAF-ECF, NFC-e, CF-e SAT, NF-e, SINTEGRA, SPED Fiscal e SPED Contribuições.
+O Totali PoS é um sistema de Frente de Caixa que vai além de atender as necessidades específicas do seu negócio. Pensamos na sua Loja como você pensa no seu cliente, de forma única e particular. Por isso, temos soluções que atendem o seu negócio para um eficiente gerenciamento, enquadrado na legislação vigente e que forneça de forma clara e fidedigna as informações necessárias para controlar o desempenho da sua Loja. 
+
+O Totali PoS é uma de nossas soluções que está devidamente homologado e certificado para emitir cupom fiscal, cupom fiscal eletrônico e nota fiscal eletrônica, os quais foram implantados e são atualizados de acordo com as exigências legais previstas para o seu Estado e Município. Nossas soluções atendem a legislação do PAF-ECF, NFC-e, CF-e SAT, NF-e, SINTEGRA, SPED Fiscal e SPED Contribuições.
 
 Para lojas de pequeno, médio e grande porte tais como: Móveis e Eletrodomésticos, Calçados e Confecções/Têxtil, Auto Peças, Materiais de Construção, Papelarias e Informática.
 
