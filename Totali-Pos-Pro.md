@@ -2,7 +2,7 @@
 1. [**Apresentação**](#Apresentação)
 2. [**Diferenciais**](#Diferenciais)
 3. [**Tour Virtual**](#Tour_Virtual)
-4. [**Venda**](#NFC-e)
+4. [**[Venda](https://github.com/FlavioSalvador/Totali-Pos-Pro/wiki/Como-Emitir-NFC%E2%80%90e-(Cupom-Eletr%C3%B4nico))**]
 
 
 
