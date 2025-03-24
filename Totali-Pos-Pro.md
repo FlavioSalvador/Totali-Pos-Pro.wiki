@@ -1,8 +1,8 @@
 # Conteúdo
 1. [**O que é o Totali Pos Pro?**](#Apresentação)
-2. [**Quais são seus Diferenciais?**](#Diferenciais)
-3. [**Faça um Tour Virtual**](#Tour_Virtual)
-4. [**[Como eu faço uma Venda em NFC-e?](https://github.com/FlavioSalvador/Totali-Pos-Pro/wiki/Como-Emitir-NFC%E2%80%90e-(Cupom-Eletr%C3%B4nico))**]
+2. [**Quais são seus diferenciais?**](#Diferenciais)
+3. [**Faça um tour virtual**](#Tour_Virtual)
+4. [**[Como eu faço uma venda em NFC-e?](https://github.com/FlavioSalvador/Totali-Pos-Pro/wiki/Como-Emitir-NFC%E2%80%90e-(Cupom-Eletr%C3%B4nico))**]
 
 
 # Apresentação
